@@ -44,7 +44,7 @@ If so, my ideas are to provide mobile-friendly online tutoring system to prep sc
 4. Check status for each posts
 5. answer history
 
-## admin page
+## Data model
 1. user
 	* ID
 	* email
@@ -95,9 +95,3 @@ If so, my ideas are to provide mobile-friendly online tutoring system to prep sc
 		* belongs_to: user
 7. point
 	* TBA 
-
-
-## Data model
-* Users
-* Questions
-* その他、voucher code, points balance, points history等々
