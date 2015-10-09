@@ -3,9 +3,10 @@
 ## objectives
 
 to know exisitence of the market and key needs about my ideas,
-1. prepare prototype services to explain ideas cleary
-2. set meetings with private schools and have discussions
-3. Sound how much they are wiiling to pay for the service.
+
+  1. prepare prototype services to explain ideas cleary
+  2. set meetings with private schools and have discussions
+  3. Sound how much they are wiiling to pay for the service.
 
 # Hypothesis
 
