@@ -47,7 +47,7 @@ If so, my ideas are to provide mobile-friendly online tutoring system to prep sc
 
 ## Data model
 1. user
-	* ID
+	* id
 	* email
 		* validates unique
 	* Name
@@ -58,14 +58,14 @@ If so, my ideas are to provide mobile-friendly online tutoring system to prep sc
 		* has_many: usercourse
 		* has_many: userrole
 2. post
-	* ID
+	* id
 	* user_id
 	* qtext
 	* models: 
 		* belongs_to: user
 		* has_many: assignment
 3. assignment
-	* ID
+	* id
 	* post_id
 	* user_id
 	* assigntext
@@ -77,11 +77,12 @@ If so, my ideas are to provide mobile-friendly online tutoring system to prep sc
 		* belongs_to: user
 		* belongs_to: post
 4. course
-	* ID
+	* id
 	* coursename
 	* models:
 		* has_many: usercourse
 5. usercourse
+        * id
 	* user_id
 	* course_id
 	* starttime
@@ -90,9 +91,14 @@ If so, my ideas are to provide mobile-friendly online tutoring system to prep sc
 		* belongs_to: user
 		* belongs_to: course
 6. userrole
+        * id
 	* user_id
 	* rolecode
 	* models:
 		* belongs_to: user
-7. point
-	* TBA 
+
+7. uploader(for posts)
+        * TBA
+
+8. points
+        * TBA(tran_history and balance table required...)
